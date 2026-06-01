@@ -24,6 +24,14 @@ bun run build
 bun run start
 ```
 
+### Deploy na Vercel
+
+1. Confirme que o projeto está no GitHub ou em um repositório remoto acessível.
+2. Crie um projeto no Vercel e aponte para este repositório.
+3. A Vercel deve usar automaticamente `npm run build` e escrever para `.vercel/output`.
+
+> Se preferir, use o `vercel.json` já incluído para exigir o build com `npm run build`.
+
 ## Funcionalidades
 
 - Criar conta / fazer login (armazenamento local).
